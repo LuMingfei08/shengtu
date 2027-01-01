@@ -5,7 +5,7 @@
 ## Trae 怎么做
 1. 打开本仓库 queue.json，在 requests 数组里加一条并提交：
    {"id":"唯一编号","prompt":"画面描述：风格、人物、背景、要什么不要什么","filename":"assets/文件名.webp","status":"pending"}
-2. 提交后告诉李嘉图一声“已提交生图需求”，他会喊绘梨衣查队列。
+2. 提交后不用通知任何人，绘梨衣每30分钟自动查队列。
 3. 绘梨衣生好图推回本仓库 assets/ 并把 status 改为 done 后，Trae 拉取仓库取图。
 
 ## 规则
